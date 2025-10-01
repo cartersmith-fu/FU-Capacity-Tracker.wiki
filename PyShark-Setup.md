@@ -6,6 +6,6 @@
 
 ```python
 import pyshark
-cap = pyshark.LiveCapture(interface='eth0'
+cap = pyshark.LiveCapture()
 cap.sniff()
 ```
